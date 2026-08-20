@@ -1,7 +1,9 @@
 # Restaurant Market Intelligence
 
 An end-to-end analytics project using Yelp business and review data to support restaurant market-entry and investment decisions.
+## Dashboard Preview
 
+![Restaurant Market Intelligence Dashboard](images/restaurant-market-dashboard.png)
 The project transforms raw restaurant data into a decision-support framework that helps explore four practical questions:
 
 - **Where should you open?**
