@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Local/raw data
+data/
+*.json
+*.jsonl
+*.csv
+*.xlsx
+
+# Environment variables / secrets
+.env
+.env.*
